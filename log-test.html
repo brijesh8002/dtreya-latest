@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    /* OVERLAY */
+    .bri-login-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.6);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        z-index: 9999;
+        box-sizing: border-box;
+    }
+
+    /* MAIN BOX */
+    .bri-login-box {
+        width: 900px;
+        max-width: 100%;
+        /* height:520px; */
+        background: #fff;
+        display: flex;
+        border-radius: 6px;
+        overflow: hidden;
+        position: relative;
+        box-sizing: border-box;
+    }
+
+    /* IMPORTANT FIX 🔥 */
+    .bri-login-left,
+    .bri-login-right {
+        flex: 1;
+        /* equal width */
+        min-width: 0;
+        /* prevents overflow */
+    }
+
+    /* LEFT IMAGE */
+    .bri-login-left {
+        aspect-ratio: 1/1;
+        overflow: hidden;
+        object-fit: cover;
+        padding: 40px;
+    }
+
+    .bri-login-left img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    /* RIGHT SIDE */
+    .bri-login-right {
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        box-sizing: border-box;
+        /* prevent padding overflow */
+    }
+
+    /* CLOSE BUTTON */
+    .bri-close {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        border: none;
+        background: #f2f2f2;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        cursor: pointer;
+    }
+
+    /* INPUT FIX */
+    .bri-login-right input {
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid #ccc;
+        padding: 10px 0;
+        margin-bottom: 20px;
+        outline: none;
+    }
+
+    /* BUTTON */
+    .bri-btn {
+        width: 100%;
+        background: #2b2f36;
+        color: #fff;
+        padding: 14px;
+        border: none;
+    }
+
+    /* OTP BOX */
+    .bri-otp-box {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .bri-otp-box input {
+        width: 100%;
+        max-width: 48px;
+        aspect-ratio: 1/1;
+        /* PERFECT SQUARE 🔥 */
+        text-align: center;
+        border: 1px solid #ccc;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:768px) {
+        .bri-login-box {
+            flex-direction: column;
+            height: auto;
+        }
+
+        .bri-login-left {
+            height: 180px;
+        }
+
+        .bri-login-right {
+            padding: 20px;
+        }
+    }
+</style>
+
+<body>
+    <div class="bri-login-overlay" id="briLoginModal">
+        <div class="bri-login-box">
+
+            <button class="bri-close" onclick="closeLogin()">
+                <i class="bi bi-x"></i>
+            </button>
+
+            <!-- LEFT IMAGE -->
+            <div class="bri-login-left">
+                <img src="assets/side-menu-img/login.webp" alt="login">
+            </div>
+
+
+            <!-- RIGHT -->
+            <div class="bri-login-right">
+
+                <!-- EMAIL -->
+                <div id="bri-email-step">
+                    <h2>LOGIN</h2>
+
+                    <label>EMAIL ID</label>
+                    <input type="email" placeholder="Enter Your Email">
+
+                    <button class="bri-btn" onclick="showOTP()">REQUEST OTP</button>
+
+                    <p class="bri-terms">
+                        By signing in, I agree to the <a href="#">Terms of Use</a>
+                        and <a href="#">Privacy Policy</a>.
+                    </p>
+                </div>
+
+                <!-- OTP -->
+                <div id="bri-otp-step" style="display:none;">
+                    <h2>VERIFY OTP</h2>
+
+                    <div class="bri-otp-box">
+                        <input type="text" maxlength="1">
+                        <input type="text" maxlength="1">
+                        <input type="text" maxlength="1">
+                        <input type="text" maxlength="1">
+                        <input type="text" maxlength="1">
+                        <input type="text" maxlength="1">
+                    </div>
+
+                    <button class="bri-btn">VERIFY</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        function showOTP() {
+            document.getElementById("bri-email-step").style.display = "none";
+            document.getElementById("bri-otp-step").style.display = "block";
+        }
+
+        /* OTP AUTO MOVE */
+        const inputs = document.querySelectorAll(".bri-otp-box input");
+
+        inputs.forEach((input, index) => {
+
+            input.addEventListener("input", () => {
+                input.value = input.value.replace(/[^0-9]/g, "");
+
+                if (input.value && index < inputs.length - 1) {
+                    inputs[index + 1].focus();
+                }
+            });
+
+            input.addEventListener("keydown", (e) => {
+                if (e.key === "Backspace" && !input.value && index > 0) {
+                    inputs[index - 1].focus();
+                }
+            });
+
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D-TREYA - Wear your vibe</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/CSS/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="icon" href="assets/side-menu-img/icon.png">
+    <link rel="stylesheet" href="assets/CSS/New-Drop.css">
+</head>
+
+<body>
+    <main class="main">
+        <div class="container-fluid p-0 m-0 ">
+            <!-- header -->
+            <header class="header custom-header">
+
+                <nav class="navbar navbar-expand-lg bg-white border-bottom py-1 fixed-top shadow-sm">
+                    <div class="container-fluid px-3 px-lg-4 d-flex justify-content-between align-items-center">
+
+
+                        <a href="index.html">
+                            <div class="logo_img">
+                                <img src="assets/slider-images/latest_logo.jpeg" alt="">
+                            </div>
+                        </a>
+
+
+
+                        <!-- Search - Visible on desktop (992px and above) -->
+                        <div class="container-search-box">
+                            <form class="search-container SearchForm" id="searchBaar">
+                                <div class="input-group">
+                                    <span class="input-group-text bg-transparent border-0 ">
+                                        <img src="assets/slider-images/search-icon.svg" height="20" alt="">
+                                    </span>
+                                    <input class="form-control border-0 shadow-none ps-2 search-input" type="search"
+                                        placeholder='Search "Overshirts"' />
+
+                                </div>
+                            </form>
+                        </div>
+                        <!--CENTER -->
+                        <div class="navbar-brand w-90 d-flex align-items-center justify-content-end gap-3">
+
+
+                            <!-- Icons - Always visible -->
+                            <!-- USER -->
+                            <!-- <a href="#" id="searchIcon" class="text-dark fs-3 nav-icon"
+                            data-bs-target="#exampleModal">
+                            <i class="bi bi-search"></i>
+                        </a> -->
+
+
+
+
+                            <a href="#" class="text-dark fs-3 nav-icon" onclick="showLog()">
+                                <i class="bi bi-person"></i>
+                            </a>
+
+                            <a href="#" class="text-dark fs-3 nav-icon">
+                                <i class="bi bi-heart"></i>
+                            </a>
+                            <!-- CART -->
+                            <a href="cart.html" class="text-dark fs-3 nav-icon">
+                                <i class="bi bi-cart"></i>
+                            </a>
+
+                            <!-- MENU BUTTON - Visible on mobile/tablet (below 992px) -->
+                            <button id="menu-toggle-btn"
+                                class="btn btn-link link-dark p-0 border-0 me-2 menu-toggle-btn d-lg-none" type="button"
+                                data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                                aria-controls="offcanvasNavbar">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor"
+                                    class="bi bi-list" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z" />
+                                </svg>
+                            </button>
+                        </div>
+
+
+
+                    </div>
+                </nav>
+            </header>
+
+            <!-- Secondary Header -->
+            <header class="secondary-header" id="secondaryHeader">
+                <div class="container-fluid d-flex justify-content-center">
+                    <ul class="nav-links d-flex  m-0 p-2 align-items-center">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="shop-All.html">Product</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contactUs.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </header>
+
+
+
+
+            <!-- HERO SECTION -->
+            <section id="hero" class="mt-5">
+                <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+
+                    <!-- Indicators -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active" data-bs-interval="5000">
+                            <img src="assets/slider-images/slider-14.png" class="d-block w-100 hero-img" alt="Slide 1">
+                        </div>
+
+                        <div class="carousel-item" data-bs-interval="5000">
+                            <img src="assets/slider-images/slider-15.png" class="d-block w-100 hero-img" alt="Slide 2">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="assets/slider-images/slider-16.png" class="d-block w-100 hero-img" alt="Slide 3">
+                        </div>
+
+                    </div>
+
+                    <!-- CONTROLS -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+
+                </div>
+            </section>
+
+
+            <!-- FEATURE  Categories-->
+            <!-- <section id="feature" class="mt-4">
+                <div class="text-center mb-3">
+                    <h2 class="fw-bold">Featured Categories</h2>
+                </div>
+
+                <div class="row m-0 gy-3 d-flex justify-content-center">
+                    <div class="col-6 col-md-4 col-lg-2 position-relative">
+                        <a href="#" class="nav-link"><img src="assets/Tshirts/oversize2.jpeg"
+                                class="img-fluid feature-img rounded-3" alt=""></a>
+                        <p class="feature-text">Oversize French Terry Cotton</p>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-2 position-relative">
+                        <a href="Outwear-Jackect.html" class="nav-link"><img src="assets/Tshirts/polo-tshirts1.jpeg"
+                                class="img-fluid feature-img rounded-3" alt=""></a>
+                        <p class="feature-text">Polycotton Polo Tshirts</p>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-2 position-relative">
+                        <a href="Jeans.html" class="nav-link"><img src="assets/Tshirts/round-neck1.jpeg"
+                                class="img-fluid feature-img rounded-3" alt=""></a>
+                        <p class="feature-text">Cotton Round Neck Tshirts</p>
+                    </div>
+
+
+                </div>
+
+            </section> -->
+
+            <section id="feature" class="mt-4">
+                <div class="text-center mb-3">
+                    <h2 class="fw-bold">Featured Categories</h2>
+                </div>
+
+                <div class="row m-0 gy-3 justify-content-center">
+
+                    <!-- ITEM -->
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <a href="shop-All.html">
+                            <div class="feature-wrapper">
+
+                                <span></span> <!-- shine effect -->
+                                <div class="feature-badge">NEW</div>
+
+                                <div class="nav-link">
+                                    <img src="assets/Tshirts/oversize2.jpeg" class="img-fluid feature-img" alt="">
+                                </div>
+
+                                <p class="feature-text">Oversize French Terry Cotton</p>
+
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- ITEM -->
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <a href="shop-All.html">
+                            <div class="feature-wrapper">
+
+                                <span></span>
+                                <div class="feature-badge">HOT</div>
+
+                                <div class="nav-link">
+                                    <img src="assets/Tshirts/polo-tshirts1.jpeg" class="img-fluid feature-img" alt="">
+                                </div>
+
+                                <p class="feature-text">Polycotton Polo Tshirts</p>
+
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- ITEM -->
+                    <div class="col-6 col-md-4 col-lg-2">
+                        <a href="shop-All.html">
+                            <div class="feature-wrapper">
+
+                                <span></span>
+
+                                <div class="nav-link">
+                                    <img src="assets/Tshirts/round-neck1.jpeg" class="img-fluid feature-img" alt="">
+                                </div>
+
+                                <p class="feature-text">Cotton Round Neck Tshirts</p>
+
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Match the Mood -->
+            <section class="Match-the-mood mt-5">
+                <div class="text-center mb-3">
+                    <h2 class="fw-bold">Match the Mood</h2>
+                </div>
+
+                <div class="container">
+                    <div class="row m-0 gy-4 justify-content-center">
+
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <img src="assets/mood-images/mood1.png" class="img-fluid mood-img" alt="Brunch">
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <img src="assets/mood-images/mood2.png" class="img-fluid mood-img" alt="Dinner">
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <img src="assets/mood-images/mood3.png" class="img-fluid mood-img" alt="Gateway">
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <img src="assets/mood-images/mood4.png" class="img-fluid mood-img" alt="Movie">
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <img src="assets/mood-images/mood5.png" class="img-fluid mood-img" alt="Single">
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- SHOP YOUR Size -->
+            <div class="text-center mb-3 mt-5">
+                <h2 class="fw-bold">SHOP YOUR SIZE</h2>
+            </div>
+            <div class="row m-0">
+                <div class="col-12 p-">
+                    <img src="assets/Steals-images/last_chance.png" class="img-fluid" alt="">
+                </div>
+            </div>
+
+
+            <!-- NEW AND POPULAR -->
+            <section id="new-and-popular" class="mt-4">
+
+                <div class="text-center mb-3">
+                    <h2 class="fw-bold">New And Popular</h2>
+                </div>
+
+                <!-- Button Slider -->
+
+
+                <!-- PRODUCTS GRID -->
+                <div class="container-fluid mt-4">
+                    <div class="row g-4">
+
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="bri-card">
+
+                                <div class="bri-img">
+
+                                    <!-- Ribbon -->
+                                    <span class="bri-ribbon bri-sale">SALE</span>
+                                    <!-- <span class="bri-ribbon bri-out">OUT OF STOCK</span> -->
+
+                                    <a href="#">
+                                        <img src="assets/Tshirts/oversize1.jpeg" alt="product">
+                                    </a>
+
+                                    <!-- Wishlist -->
+                                    <button class="bri-wishlist">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+
+                                    <!-- Hover Icons -->
+                                    <div class="bri-hover-icons">
+                                        <a href="product-details.html"><i class="bi bi-eye"></i></a>
+                                        <a href="cart.html"><i class="bi bi-cart"></i></a>
+                                    </div>
+
+                                </div>
+
+                                <div class="bri-content">
+
+                                    <a href="#" class="bri-title">
+                                        Oversize Light Beige T-shirt
+                                    </a>
+
+                                    <!-- Rating -->
+                                    <div class="bri-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                        <i class="bi bi-star"></i>
+                                        <span>(120)</span>
+                                    </div>
+
+                                    <!-- Price -->
+                                    <div class="bri-price-box">
+                                        <span class="bri-price">₹999</span>
+                                        <span class="bri-old-price">₹1499</span>
+                                        <span class="bri-discount">33% OFF</span>
+                                    </div>
+
+                                    <!-- Sizes -->
+                                    <!-- <div class="bri-sizes">
+            <span>S</span>
+            <span>M</span>
+            <span>L</span>
+            <span>XL</span>
+          </div> -->
+
+                                    <!-- Button -->
+                                    <a href="product-details.html">
+                                        <button class="bri-cart-btn">
+                                            Quick Review
+                                        </button>
+                                    </a>
+
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="bri-card">
+
+                                <div class="bri-img">
+
+                                    <!-- Ribbon -->
+                                    <span class="bri-ribbon bri-sale">SALE</span>
+                                    <!-- <span class="bri-ribbon bri-out">OUT OF STOCK</span> -->
+
+                                    <a href="#">
+                                        <img src="assets/Tshirts/oversize1.jpeg" alt="product">
+                                    </a>
+
+                                    <!-- Wishlist -->
+                                    <button class="bri-wishlist">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+
+                                    <!-- Hover Icons -->
+                                    <div class="bri-hover-icons">
+                                        <a href="product-details.html"><i class="bi bi-eye"></i></a>
+                                        <a href="cart.html"><i class="bi bi-cart"></i></a>
+                                    </div>
+
+                                </div>
+
+                                <div class="bri-content">
+
+                                    <a href="#" class="bri-title">
+                                        Oversize Light Beige T-shirt
+                                    </a>
+
+                                    <!-- Rating -->
+                                    <div class="bri-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                        <i class="bi bi-star"></i>
+                                        <span>(120)</span>
+                                    </div>
+
+                                    <!-- Price -->
+                                    <div class="bri-price-box">
+                                        <span class="bri-price">₹999</span>
+                                        <span class="bri-old-price">₹1499</span>
+                                        <span class="bri-discount">33% OFF</span>
+                                    </div>
+
+                                    <!-- Sizes -->
+                                    <!-- <div class="bri-sizes">
+            <span>S</span>
+            <span>M</span>
+            <span>L</span>
+            <span>XL</span>
+          </div> -->
+
+                                    <!-- Button -->
+                                    <a href="product-details.html">
+                                        <button class="bri-cart-btn">
+                                            Quick Review
+                                        </button>
+                                    </a>
+
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="bri-card">
+
+                                <div class="bri-img">
+
+                                    <!-- Ribbon -->
+                                    <span class="bri-ribbon bri-sale">SALE</span>
+                                    <!-- <span class="bri-ribbon bri-out">OUT OF STOCK</span> -->
+
+                                    <a href="#">
+                                        <img src="assets/Tshirts/oversize1.jpeg" alt="product">
+                                    </a>
+
+                                    <!-- Wishlist -->
+                                    <button class="bri-wishlist">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+
+                                    <!-- Hover Icons -->
+                                    <div class="bri-hover-icons">
+                                        <a href="product-details.html"><i class="bi bi-eye"></i></a>
+                                        <a href="cart.html"><i class="bi bi-cart"></i></a>
+                                    </div>
+
+                                </div>
+
+                                <div class="bri-content">
+
+                                    <a href="#" class="bri-title">
+                                        Oversize Light Beige T-shirt
+                                    </a>
+
+                                    <!-- Rating -->
+                                    <div class="bri-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                        <i class="bi bi-star"></i>
+                                        <span>(120)</span>
+                                    </div>
+
+                                    <!-- Price -->
+                                    <div class="bri-price-box">
+                                        <span class="bri-price">₹999</span>
+                                        <span class="bri-old-price">₹1499</span>
+                                        <span class="bri-discount">33% OFF</span>
+                                    </div>
+
+                                    <!-- Sizes -->
+                                    <!-- <div class="bri-sizes">
+            <span>S</span>
+            <span>M</span>
+            <span>L</span>
+            <span>XL</span>
+          </div> -->
+
+                                    <!-- Button -->
+                                    <a href="product-details.html">
+                                        <button class="bri-cart-btn">
+                                            Quick Review
+                                        </button>
+                                    </a>
+
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="bri-card">
+
+                                <div class="bri-img">
+
+                                    <!-- Ribbon -->
+                                    <span class="bri-ribbon bri-sale">SALE</span>
+                                    <!-- <span class="bri-ribbon bri-out">OUT OF STOCK</span> -->
+
+                                    <a href="#">
+                                        <img src="assets/Tshirts/oversize1.jpeg" alt="product">
+                                    </a>
+
+                                    <!-- Wishlist -->
+                                    <button class="bri-wishlist">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+
+                                    <!-- Hover Icons -->
+                                    <div class="bri-hover-icons">
+                                        <a href="product-details.html"><i class="bi bi-eye"></i></a>
+                                        <a href="cart.html"><i class="bi bi-cart"></i></a>
+                                    </div>
+
+                                </div>
+
+                                <div class="bri-content">
+
+                                    <a href="#" class="bri-title">
+                                        Oversize Light Beige T-shirt
+                                    </a>
+
+                                    <!-- Rating -->
+                                    <div class="bri-rating">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                        <i class="bi bi-star"></i>
+                                        <span>(120)</span>
+                                    </div>
+
+                                    <!-- Price -->
+                                    <div class="bri-price-box">
+                                        <span class="bri-price">₹999</span>
+                                        <span class="bri-old-price">₹1499</span>
+                                        <span class="bri-discount">33% OFF</span>
+                                    </div>
+
+                                    <!-- Sizes -->
+                                    <!-- <div class="bri-sizes">
+            <span>S</span>
+            <span>M</span>
+            <span>L</span>
+            <span>XL</span>
+          </div> -->
+
+                                    <!-- Button -->
+                                    <a href="product-details.html">
+                                        <button class="bri-cart-btn">
+                                            Quick Review
+                                        </button>
+                                    </a>
+
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+
+
+                <!-- VIEW MORE -->
+                <div class="text-center mt-5">
+                    <button id="" class="btn show_more btn-outline-dark">
+                        <a href="shop-All.html"><i class="bi bi-eye"></i> View All</a>
+                    </button>
+                </div>
+
+            </section>
+
+
+
+            <!-- Video section  -->
+
+            <section id="shop-video">
+                <div class="row g-0 h-100 shadow shop-video-container">
+                    <div class="col-lg-6 col-md-12 col-sm-12 shop-video-col">
+                        <video autoplay muted loop src="assets/slider-images/video.mp4" class="shop-video-element"
+                            alt="">
+                    </div>
+                    <div
+                        class="col-lg-6 col-md-12 col-sm-12 shop-text-col d-flex flex-column align-items-center justify-content-center">
+                        <p class="shop-video-title">THE T-SHIRT WORLD OF DTREYA</p>
+                        <p class="shop-video-desc">At DTreya, we redefine the modern shopping experience, merging
+                            seamless digital convenience with engaging in-store interactions. Whether you're shopping
+                            online or visiting our immersive retail spaces, we ensure a smooth, stylish, and hassle-free
+                            journey that caters to today's fashion-forward men.</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- footer -->
+
+
+
+
+
+
+
+            <footer class="vx-footer-shell">
+
+                <div class="vx-footer-frame">
+
+                    <!-- BRAND AREA -->
+                    <div class="vx-brand-zone">
+
+                        <img src="assets/slider-images/latest_logo.jpeg" class="vx-brand-mark">
+
+                        <p class="vx-brand-story">
+                            D-TREYA is a contemporary fashion label built for modern lifestyles.
+                            We combine comfort, minimal aesthetics, and premium quality fabrics
+                            to create clothing designed for everyday confidence.
+                        </p>
+
+                        <div class="vx-brand-location">
+                            <span>📍</span>
+                            Officer City 1, Raj Nagar Ext
+                            Ghaziabad 201017
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- LINKS GRID -->
+                    <div class="vx-links-grid">
+
+                        <!-- COMPANY -->
+                        <div class="vx-column-block">
+
+                            <h4 class="vx-column-head">Company</h4>
+
+                            <a href="about.html">About Us</a>
+                            <a href="privacy-policy.html">Privacy Policy</a>
+                            <a href="Term-Condition.html">Terms & Conditions</a>
+                            <a href="return-exchange-policy.html">Return Policy</a>
+                            <a href="contactUs.html">Contact</a>
+                            <a href="dashboard.html">Dashboard</a>
+
+                        </div>
+
+
+                        <!-- CONTACT -->
+                        <div class="vx-column-block">
+
+                            <h4 class="vx-column-head">Reach Us</h4>
+
+                            <div class="vx-contact-row">📞 +91 7310126250</div>
+                            <div class="vx-contact-row">✉ xyz@gmail.com</div>
+                            <div class="vx-contact-row">🌐 www.xyz.com</div>
+
+                        </div>
+
+
+
+                        <!-- NEWSLETTER -->
+                        <div class="vx-column-block">
+
+                            <h4 class="vx-column-head">Newsletter</h4>
+
+                            <p class="vx-news-caption">
+                                Join our newsletter to receive exclusive deals and product launches.
+                            </p>
+
+                            <div class="vx-news-input">
+                                <input type="email" placeholder="Enter your email">
+                                <button>Subscribe</button>
+                            </div>
+
+
+                            <div class="vx-social-line">
+
+                                <a href="#"><i class="bi bi-instagram"></i></a>
+                                <a href="#"><i class="bi bi-facebook"></i></a>
+                                <a href="#"><i class="bi bi-linkedin"></i></a>
+                                <a href="#"><i class="bi bi-youtube"></i></a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- COPYRIGHT -->
+                <div class="vx-footer-bottomline">
+                    © 2026 D-TREYA | Designed & Developed By <a href="https://tssgtech.com/">Tssg-Tech</a>
+                </div>
+
+            </footer>
+
+
+
+            <!-- side Menu -->
+            <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title text-center" id="offcanvasNavbarLabel">Categories</h5>
+                    <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body ">
+                    <div class="d-flex justify-content-between ">
+                        <div><img src="assets/mood-images/mood1.png" height="90px" width="90px" alt=""></div>
+                        <div><img src="assets/mood-images/mood2.png" height="90px" width="90px" alt=""></div>
+                        <div><img src="assets/mood-images/mood3.png" height="90px" width="90px" alt=""></div>
+                        <div><img src="assets/mood-images/mood4.png" height="90px" width="90px" alt=""></div>
+                    </div>
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="shop-All.html">Shop All</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="shop-All.html">T-Shirts</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contactUs.html">Contact Us</a>
+                        </li>
+
+
+                    </ul>
+                    <form class="d-flex mt-3" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                        <button class="btn btn-outline-dark" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+
+
+
+            <!-- Modal -->
+            <div class="bri-login-overlay" id="briLoginModal">
+                <div class="bri-login-box">
+
+                    <button class="bri-close" onclick="closeLog()">
+                        <i class="bi bi-x"></i>
+                    </button>
+
+                    <!-- LEFT IMAGE -->
+                    <div class="bri-login-left">
+                        <img src="assets/side-menu-img/login.webp" alt="login">
+                    </div>
+
+
+                    <!-- RIGHT -->
+                    <div class="bri-login-right">
+
+                        <!-- EMAIL -->
+                        <div id="bri-email-step">
+                            <h2 class="mb-4">LOGIN</h2>
+
+                            <label class="mb-2">EMAIL ID</label>
+                            <input type="email" placeholder="Enter Your Email">
+
+                            <button class="bri-btn" onclick="showOTP()">REQUEST OTP</button>
+
+                            <p class="bri-terms">
+                                By signing in, I agree to the <a href="#">Terms of Use</a>
+                                and <a href="#">Privacy Policy</a>.
+                            </p>
+                        </div>
+
+                        <!-- OTP -->
+                        <div id="bri-otp-step" style="display:none;">
+                            <h2 class="mb-4">VERIFY OTP</h2>
+
+                            <div class="bri-otp-box">
+                                <input type="text" maxlength="1">
+                                <input type="text" maxlength="1">
+                                <input type="text" maxlength="1">
+                                <input type="text" maxlength="1">
+                                <input type="text" maxlength="1">
+                                <input type="text" maxlength="1">
+                            </div>
+
+                            <button class="bri-btn">VERIFY</button>
+                            <!-- <button class="bri-btn mt-1">RESEND OTP</button> -->
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <script>
+                function showOTP() {
+                    document.getElementById("bri-email-step").style.display = "none";
+                    document.getElementById("bri-otp-step").style.display = "block";
+                }
+
+                /* OTP AUTO MOVE */
+                const inputs = document.querySelectorAll(".bri-otp-box input");
+
+                inputs.forEach((input, index) => {
+
+                    input.addEventListener("input", () => {
+                        input.value = input.value.replace(/[^0-9]/g, "");
+
+                        if (input.value && index < inputs.length - 1) {
+                            inputs[index + 1].focus();
+                        }
+                    });
+
+                    input.addEventListener("keydown", (e) => {
+                        if (e.key === "Backspace" && !input.value && index > 0) {
+                            inputs[index - 1].focus();
+                        }
+                    });
+
+                });
+            </script>
+
+
+        </div>
+    </main>
+
+
+    <script>
+        document.querySelectorAll('.bri-wishlist').forEach(btn => {
+            btn.addEventListener('click', () => {
+                btn.classList.toggle('active');
+            });
+        });
+
+
+    </script>
+
+    <!-- My Script File -->
+    <script src="./assets/JS/my_script.js"></script>
+    <script src="./assets/JS/new_script.js"></script>
+    <!-- My Script File -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/JS/script.js"></script>
+
+</body>
+
+</html>
